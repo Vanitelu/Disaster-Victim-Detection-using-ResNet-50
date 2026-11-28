@@ -1,0 +1,7 @@
+Django
+mysqlclient
+numpy
+pandas
+matplotlib
+scikit-learn
+xlwt
